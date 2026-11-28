@@ -1,6 +1,6 @@
 # Matrix Clock
 <img width="293" height="586" alt="asdasd" src="https://github.com/user-attachments/assets/fd4feda3-0a8a-4c74-a319-d5d7d789a959" />
-<img width="517" height="450" alt="Screenshot 2026-11-28 111803" src="https://github.com/user-attachments/assets/a5ebb600-b4b9-4dd4-b0a0-fd01b9b656f8" />
+<img width="864" height="711" alt="Screenshot 2026-11-28 160718" src="https://github.com/user-attachments/assets/c874ec40-3151-41be-bb38-ede04e2e3850" />
 <img width="2529" height="1823" alt="Screenshot 2026-11-28 160735" src="https://github.com/user-attachments/assets/d47a6d80-fca1-48a1-a2dc-497e6d73951c" />
 
 
